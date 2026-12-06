@@ -119,6 +119,7 @@
 
 *Agents that find, qualify, and reach out to buyers.*
 
+- 💰 [FairValid MCP](https://fairvalid.com/help/mcp) — Hosted email verification and B2B lead discovery for AI workflows; account required, free tier then paid.
 - 💰 [Instantly](https://instantly.ai/) — Cold-outreach platform with AI-assisted sending and deliverability tooling.
 - 🛠️ [OpenOutreach](https://github.com/eracle/OpenOutreach) — Self-hosted open-source AI lead finder that qualifies prospects and exports a CSV.
 - 🛠️ [SalesGPT](https://github.com/filip-michalsky/SalesGPT) — Context-aware AI sales agent that engages leads across voice, email, SMS, and WhatsApp.
