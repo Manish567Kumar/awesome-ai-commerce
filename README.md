@@ -114,6 +114,7 @@
 - 💰 [Klaviyo](https://www.klaviyo.com/) — Ecommerce marketing with best-in-class predictive and AI data.
 - 🛠️ [Mautic](https://github.com/mautic/mautic) — Open-source marketing automation (email, campaigns, segmentation); self-hosted.
 - 💰 [Omnisend](https://www.omnisend.com/) — Email and SMS marketing built for ecommerce, with AI assist.
+- [Orkas](https://orkas.ai/use/content-writing/?source=gh_aicommerce) — AI workspace for drafting product-page copy and campaign assets from approved product facts and photos.
 
 ## Sales & Lead Generation
 
