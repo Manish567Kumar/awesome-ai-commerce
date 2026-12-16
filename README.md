@@ -57,6 +57,7 @@
 - 🛠️ [Chatwoot](https://github.com/chatwoot/chatwoot) — Open-source customer engagement suite with an omnichannel inbox and AI add-ons.
 - 💰 [Manychat](https://manychat.com/) — Popular no-code chat marketing for Instagram, WhatsApp, and Messenger.
 - 🛠️ [Typebot](https://github.com/baptisteArno/typebot.io) — Open-source conversational form and chatbot builder you can embed or run on WhatsApp.
+- 🛠️ [whatsapp-chatbot](https://github.com/bibinprathap/whatsapp-chatbot) — WhatsApp ordering bot with SQLite carts and optional OpenAI extraction of items, quantities, and delivery addresses.
 
 ## Customer Support Automation
 
