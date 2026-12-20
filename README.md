@@ -99,6 +99,8 @@
 
 *Turn raw product shots into clean, on-brand catalog images at scale.*
 
+- 💰 [Ace Data Cloud Studio](https://studio.acedata.cloud/) — Turn product photos into menu-poster drafts and let clients try the workflow.
+
 - 💰 [Kive](https://kive.ai/) — Re-renders products into consistent studio scenes across a whole catalog.
 - 💰 [Photoroom](https://www.photoroom.com/) — AI background removal and product-scene generation, strong at batch processing.
 - 🛠️ [rembg](https://github.com/danielgatis/rembg) — Popular open-source tool and library to remove image backgrounds; scriptable for bulk catalogs.
