@@ -65,6 +65,7 @@
 - 🛠️ [Basjoo](https://github.com/haoyiyin/basjoo) — Open-source AI support platform with a RAG knowledge base and an embeddable chat widget.
 - 💰 [Gorgias](https://www.gorgias.com/) — Ecommerce-native helpdesk with AI automation and deep Shopify order actions.
 - 💰 [Intercom (Fin)](https://www.intercom.com/fin) — AI agent that resolves support conversations across channels.
+- 💰 [QuatroChat](https://quatrochat.com) — AI chatbot and live chat for online shops, with product search and human handoff.
 - 💰 [Re:amaze](https://www.reamaze.com/) — Helpdesk and chat with AI replies, aimed at SMB stores.
 - 💰 [Tidio](https://www.tidio.com/) — Chat and AI support widget popular with small stores.
 
