@@ -120,6 +120,7 @@
 *Agents that find, qualify, and reach out to buyers.*
 
 - 💰 [Instantly](https://instantly.ai/) — Cold-outreach platform with AI-assisted sending and deliverability tooling.
+- 💰 [Leadsets](https://www.leadsets.ai/) — B2B contact search, enrichment and work email verification for AI agents.
 - 🛠️ [OpenOutreach](https://github.com/eracle/OpenOutreach) — Self-hosted open-source AI lead finder that qualifies prospects and exports a CSV.
 - 🛠️ [SalesGPT](https://github.com/filip-michalsky/SalesGPT) — Context-aware AI sales agent that engages leads across voice, email, SMS, and WhatsApp.
 
